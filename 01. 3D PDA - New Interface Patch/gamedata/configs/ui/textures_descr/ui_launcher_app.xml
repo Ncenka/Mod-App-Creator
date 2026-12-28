@@ -1,0 +1,12 @@
+<w>
+	
+	<file name="ui\launcher_app">
+   
+   		<texture id="ui_launcher_app_e" x="0" y="50" width="50" height="50" />
+		<texture id="ui_launcher_app_h" x="0" y="0" width="50" height="50" />
+		<texture id="ui_launcher_app_t" x="0" y="0" width="50" height="50" />
+		<texture id="ui_launcher_app_d" x="0" y="50" width="50" height="50" />
+	
+	</file>
+
+</w>
